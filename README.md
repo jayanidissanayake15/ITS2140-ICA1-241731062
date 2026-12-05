@@ -5,7 +5,6 @@
 - Name: Jayani Dissanayake
 - Student ID: 241731062
 - Batch: 73
-- Institute: IJSE
 
 ### Part A - Digital Study Note
 - Simple Linear Regression
